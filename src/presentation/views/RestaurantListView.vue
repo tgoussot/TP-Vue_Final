@@ -59,6 +59,7 @@ function allerVersDetail(restaurantId: string) {
   font-size: 1.25rem;
   font-weight: 600;
   margin: 0;
+  text-align: center;
 }
 
 .page__content {

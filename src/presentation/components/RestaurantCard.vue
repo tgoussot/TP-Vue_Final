@@ -10,12 +10,8 @@
 
 <script setup lang="ts">
 import type { components } from '@/types/openapi.d.ts'
-
-// Le type Restaurant vient du fichier généré depuis le backend
 type Restaurant = components['schemas']['Restaurant']
 
-// Ce composant reçoit un restaurant en prop et émet un événement quand on clique dessus
-// Il ne fait AUCUN appel HTTP — c'est la vue ou le store qui s'en charge
 defineProps<{
   restaurant: Restaurant
 }>()
